@@ -135,6 +135,7 @@ Claude Code features, skills, hooks, and MCP tooling used to coordinate agents o
 
 - [Agent-MCP](https://github.com/rinadelph/Agent-MCP) - Framework for coordinating multiple specialized agents in parallel through the Model Context Protocol.
 - [ccpm](https://github.com/automazeio/ccpm) - Project-management skill that turns GitHub issues into tasks executed by parallel agents in Git worktrees.
+- [ChronoVM](https://github.com/apenugon/chronovm) - KVM microVM sandboxes with Claude Code skill and MCP server for parallel agent fork, shared snapshots, and three-way merge.
 - [Claude Agent SDK Subagents](https://code.claude.com/docs/en/agent-sdk/subagents) - Programmatic subagent definitions with spawn-depth, concurrency, and spend caps for nested agent trees.
 - [Claude Code Advanced Patterns](https://resources.anthropic.com/hubfs/Claude%20Code%20Advanced%20Patterns_%20Subagents,%20MCP,%20and%20Scaling%20to%20Real%20Codebases.pdf) - Anthropic-authored guide to subagents, MCP, and scaling Claude Code across real codebases.
 - [Claude Code Agent Teams](https://code.claude.com/docs/en/agent-teams) - Experimental feature coordinating multiple Claude Code sessions with a shared task list and inter-agent messaging.
